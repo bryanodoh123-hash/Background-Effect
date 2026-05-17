@@ -1,0 +1,183 @@
+
+/* ==================== PRE-WRITTEN ==================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.sidebar {
+    width: 200px;
+    background: #000;
+    color: white;
+    padding: 24px 16px;
+    position: fixed;
+    top: 0;
+    bottom: 70px;
+}
+
+.logo {
+    color: #1DB954;
+    font-size: 1.3em;
+    font-weight: bold;
+    margin-bottom: 24px;
+}
+
+.sidebar a {
+    display: block;
+    color: #aaa;
+    text-decoration: none;
+    margin: 10px 0;
+    font-size: 0.87em;
+}
+
+.sidebar a.active {
+    color: white;
+    font-weight: bold;
+}
+
+.main {
+    margin-left: 200px;
+    padding: 24px 24px 90px;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.heading {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.subheading {
+    font-size: 0.85em;
+    color: #aaa;
+    margin-bottom: 22px;
+}
+
+.section-title {
+    font-size: 1em;
+    font-weight: bold;
+    margin: 24px 0 12px;
+}
+
+.row {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 155px;
+    border-radius: 10px;
+    padding: 14px;
+    cursor: pointer;
+}
+
+.cover {
+    height: 110px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3em;
+}
+
+.card h3 {
+    font-size: 0.85em;
+    color: white;
+}
+
+.card p {
+    font-size: 0.73em;
+    color: #aaa;
+    margin-top: 3px;
+}
+
+.bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #181818;
+    border-top: 1px solid #282828;
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: white;
+}
+
+.bar .icon {
+    font-size: 2em;
+}
+
+.bar .info h4 {
+    font-size: 0.85em;
+}
+
+.bar .info p {
+    font-size: 0.72em;
+    color: #aaa;
+}
+
+.bar .controls {
+    margin-left: auto;
+    display: flex;
+    gap: 18px;
+    font-size: 1.3em;
+    cursor: pointer;
+}
+
+/* ==================== YOUR TASK ==================== */
+
+body {
+    font-family: Arial, sans-serif;
+    background-image: radial-gradient(circle, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+    background-size: 24px 24px;
+
+    /* Step 1: Set background-color — give the page a dark colour */
+    background-color: #181818;
+    /* Step 2: Set background-repeat — should the dot pattern tile across the page? */
+    background-repeat: repeat;
+
+    /* Step 3: Set background-position — where should the pattern start on the page? */
+    background-position: 0 0;
+
+    /* Step 4: Set background-attachment — scroll the page slowly and try: fixed / scroll */
+    background-attachment: scroll;
+
+}
+
+/* Step 5: Set a background-color for card .c1 — pick any dark colour you like! */
+.c1 {
+    background-color: #5e5a5a;
+}
+
+/* Step 6: Set a background-color for card .c2 */
+.c2 {
+    background-color: #af5c59;
+}
+
+/* Step 7: Set a background-color for card .c3 */
+.c3 {
+    background-color: #0057ad;
+}
+
+/* Step 8: Set a background-color for card .c4 */
+.c4 {
+    background-color: #d38d0a;
+}
+
+/* Step 9: Set a background-color for card .c5 */
+.c5 {
+    background-color: #b4b21d;
+}
+
+/* Step 10: Set a background-color for card .c6 */
+.c6 {
+    background-color: #129127;
+}
+
